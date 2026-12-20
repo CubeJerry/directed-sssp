@@ -1,0 +1,6 @@
+.lake/
+Frontier/
+Frontier
+*.olean
+*.ilean
+*.trace
