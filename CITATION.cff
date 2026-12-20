@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+title: "Directed Shortest Paths: Multi-Root One-Parent Hollow Heap Dijkstra in Lean 4"
+message: "If you use this Lean 4 formalization, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Jerry Jiaheng
+repository-code: "https://github.com/CubeJerry/directed-sssp"
+url: "https://github.com/CubeJerry/directed-sssp"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-20"
+abstract: >-
+  A machine-checked Lean 4 formalization of Multi-Root One-Parent Hollow Heap
+  Dijkstra (Hansen, Kaplan, Tarjan, and Zwick, 2015/2017) implemented directly
+  in the real comparison-addition word RAM model (Frontier.RAM) of the Big O
+  Speedrun Directed Shortest Paths benchmark. Proves exact single-source
+  shortest path correctness on all directed graphs with nonnegative real edge
+  weights and establishes the amortized cost bound
+  400 * (n + m + k * (floor(log2(n + m + 1)) + 1)) with k <= min(n, m + 1),
+  yielding O(n log n) time for m <= n log n (matching the n log ; n log
+  information-theoretic frontier) as well as O(n (log n)^b) for all b >= 1,
+  O(n^a) for all 1 < a <= 2, and the unconditional O((n + 1)(m + 1)) fallback
+  bound. Verified in Lean 4 (v4.34.1) using only standard axioms (propext,
+  Classical.choice, Quot.sound) and independently accepted as Lean Verified by
+  bigospeedrun/verifier (issue #412, commit 9485bd0c46bd960550907b6193b8364e22e7563a).
+  Formalized by Jerry Jiaheng Chen (@CubeJerry) with Google Antigravity.
+keywords:
+  - Lean 4
+  - formal verification
+  - Dijkstra's algorithm
+  - hollow heap
+  - directed shortest paths
+  - single-source shortest paths
+  - amortized analysis
+  - word RAM
+  - Big O Speedrun
+references:
+  - type: article
+    title: "Hollow Heaps"
+    authors:
+      - family-names: Hansen
+        given-names: Thomas Dueholm
+      - family-names: Kaplan
+        given-names: Haim
+      - family-names: Tarjan
+        given-names: Robert E.
+      - family-names: Zwick
+        given-names: Uri
+    journal: "ACM Transactions on Algorithms"
+    volume: 13
+    issue: 3
+    year: 2017
+    doi: "10.1145/3093240"

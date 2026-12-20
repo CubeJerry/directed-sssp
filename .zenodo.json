@@ -1,0 +1,40 @@
+{
+  "title": "Directed Shortest Paths: Multi-Root One-Parent Hollow Heap Dijkstra in Lean 4",
+  "upload_type": "software",
+  "description": "<p>A complete, machine-checked Lean 4 formalization of <strong>Multi-Root One-Parent Hollow Heap Dijkstra</strong> (Hansen, Kaplan, Tarjan, and Zwick, 2015/2017) implemented directly in the real comparison-addition word RAM model (<code>Frontier.RAM</code>) for the <a href=\"https://bigospeedrun.com/directed-sssp\">Big O Speedrun — Directed Shortest Paths</a> benchmark.</p><p><strong>Main results proved:</strong></p><ul><li>Exact single-source shortest path correctness (<code>State.Solves</code>) on every directed graph with nonnegative real edge weights (including zero-weight cycles, self-loops, parallel edges, and unreachable vertices).</li><li>Exact amortized work bound <code>cost(G, s) &le; 400 &middot; (n + m + k &middot; (&lfloor;log<sub>2</sub>(n + m + 1)&rfloor; + 1))</code>, where <code>k &le; min(n, m + 1)</code> is the number of settled reachable vertices.</li><li>Asymptotic frontier bounds: <code>O(n log n)</code> for <code>m &le; n log n</code> (the <code>n log ; n log</code> frontier), <code>O(n (log n)<sup>b</sup>)</code> for every rational <code>b &ge; 1</code>, <code>O(n<sup>a</sup>)</code> for every rational <code>1 &lt; a &le; 2</code>, and the unconditional <code>O((n + 1)(m + 1))</code> fallback bound on all graphs (including <code>m = 0</code>).</li></ul><p><strong>Verification:</strong> Built and kernel-checked with <code>leanprover/lean4:v4.34.1</code>, Mathlib <code>d13f23b723b8a846827a245b89c10fc7d3f11612</code>, and <code>bigospeedrun/c-hd-proof</code> at <code>98c53accb47a505482a1781597ae14bf67e81cec</code>, using only standard Lean axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>). Independently accepted as <em>Lean Verified</em> on <code>bigospeedrun/verifier</code> issue #412 (verified source commit <code>9485bd0c46bd960550907b6193b8364e22e7563a</code>).</p><p><strong>Author &amp; AI Assistance Disclosure:</strong> Jerry Jiaheng Chen (<code>@CubeJerry</code>) with Google Antigravity.</p>",
+  "creators": [
+    {
+      "name": "Chen, Jerry Jiaheng"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "Dijkstra's algorithm",
+    "hollow heap",
+    "directed shortest paths",
+    "single-source shortest paths",
+    "amortized analysis",
+    "word RAM",
+    "Big O Speedrun"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1145/3093240",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/bigospeedrun/verifier/issues/412",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/bigospeedrun/c-hd-proof/tree/98c53accb47a505482a1781597ae14bf67e81cec",
+      "relation": "requires",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Verified Lean 4 proof commit: 9485bd0c46bd960550907b6193b8364e22e7563a (bigospeedrun/verifier issue #412, workflow run 50601710648). Formalized by Jerry Jiaheng Chen (@CubeJerry) with Google Antigravity."
+}
