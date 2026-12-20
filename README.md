@@ -1,4 +1,5 @@
 # Directed Shortest Paths — Multi-Root One-Parent Hollow Heap Dijkstra in Lean 4
+[![DOI](https://zenodo.org/badge/github/1504112542.svg)](https://doi.org/10.5281/zenodo.25445147)
 
 Formal verification of **Multi-Root One-Parent Hollow Heap Dijkstra** (Hansen, Kaplan, Tarjan, Zwick 2015, §2) in Lean 4 for the [Big O Speedrun — Directed Shortest Paths](https://bigospeedrun.com/directed-sssp) benchmark.
 
